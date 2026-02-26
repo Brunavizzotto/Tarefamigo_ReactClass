@@ -7,6 +7,10 @@ export const Header = () => {
             <img src={Logo} alt="Logo" />
             <span>Tarefamigo</span>
         </div>
+        <div className='themeselector'>
+          <span className='light'></span>
+          <span className='dark'></span>
+        </div>
     </header>
   )
 }
